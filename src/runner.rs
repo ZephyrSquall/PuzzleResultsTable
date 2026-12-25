@@ -68,7 +68,7 @@ pub fn run_solvers<T: Solver, F: Fn(&T) -> bool>(
 
             // Convert the solution and duration from the solver into strings that can be inserted
             // in the final two columns of the table.
-            let solution = result.solution.to_string();
+            let solution = result.solution;
             // Pad time strings with zeroes until they are at least four characters long, then
             // insert a decimal point three characters from the end of the string. This way the
             // number of microseconds is converted to a display of milliseconds with a
